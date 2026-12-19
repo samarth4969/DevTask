@@ -253,9 +253,9 @@ All 27 tests passed with zero failures in the latest test run.
 
 ## AI-Assisted Development – CodeZero
 
-The CodeZero VS Code extension was used as an AI development assistant during the development process.
+The CodeZero VS Code extension was used as an AI development assistant during the development process. It assisted with repository understanding, code quality review, backend API analysis, test coverage evaluation and frontend review.
 
-AI assistance was used for repository analysis and code quality review. The generated suggestions were reviewed against the actual source code.
+All suggestions were reviewed against the actual source code. The following activities document the AI-assisted development workflow.
 
 ### CodeZero Activity 1 – Repository Architecture Analysis
 
@@ -272,6 +272,33 @@ AI assistance was used for repository analysis and code quality review. The gene
 - **AI assistance:** CodeZero analysed the frontend and backend source code and generated a prioritized list of findings.
 - **Independent verification:** Reviewed the reported file locations and compared findings with the actual implementation.
 - **Outcome:** Identified potential security improvements, authentication concerns, duplicated validation logic, inconsistent error handling and opportunities for better code organization.
+- **Implementation status:** Findings were documented for further review. Recommendations were not automatically applied.
+
+### CodeZero Activity 3 – Backend API Testing and Debugging Review
+
+- **Task:** Review backend API routes, controllers, authentication middleware, database operations and existing automated tests.
+- **Purpose:** Identify potential API failures, validation gaps, authentication weaknesses and missing test coverage.
+- **AI assistance:** CodeZero analysed backend implementation and suggested improvements and additional test cases for authentication, projects, tasks and database operations.
+- **Independent verification:** Compared reported file paths and code references with the existing implementation and reviewed the suggested test scenarios.
+- **Outcome:** Identified opportunities to improve duplicate-email handling, API validation, authentication, pagination, error handling and automated test coverage.
+- **Implementation status:** Findings and suggested improvements were documented for further review. No files were automatically modified.
+
+### CodeZero Activity 4 – Backend Test Coverage and Edge-Case Validation
+
+- **Task:** Review existing backend test cases and identify missing test scenarios across authentication, project management, task management and team member APIs.
+- **Purpose:** Improve test coverage and identify potential failures in edge cases and unusual user workflows.
+- **AI assistance:** CodeZero analysed existing test files and corresponding controllers, then suggested additional test cases with expected HTTP status codes and explanations.
+- **Independent verification:** Compared suggested test scenarios with existing test cases and reviewed relevant backend routes and controller logic.
+- **Outcome:** Identified missing test coverage for concurrent duplicate registration, invalid MongoDB ObjectIds, cross-user resource access, non-existent resources, deadline boundary conditions and team member statistics.
+- **Implementation status:** Test improvement recommendations were documented. Suggested tests have not yet been implemented or executed.
+
+### CodeZero Activity 5 – Frontend Code Review and UI Error Handling
+
+- **Task:** Review the React frontend for component structure, API communication, authentication handling, form validation, loading states and user experience.
+- **Purpose:** Identify frontend bugs, improve maintainability and understand potential performance and usability issues.
+- **AI assistance:** CodeZero analysed the React components, API service, protected routes and CSS files, generating a prioritized list of frontend improvement suggestions.
+- **Independent verification:** Compared the reported file locations and code references with the actual frontend implementation.
+- **Outcome:** Identified potential improvements involving API error handling, token validation, API request optimization, environment configuration, reusable date utilities, form validation and consistent error messages.
 - **Implementation status:** Findings were documented for further review. Recommendations were not automatically applied.
 
 ## Known Limitations
