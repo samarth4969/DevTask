@@ -44,6 +44,23 @@ The application uses React for the frontend, Node.js and Express.js for REST API
 - Upcoming deadlines.
 - Overdue project and task indicators.
 
+## Screenshots
+
+### Login Page
+![DevTask Login](screenshots/login.png)
+
+### Dashboard Overview
+![DevTask Dashboard](screenshots/dashboard.png)
+
+### Project Management
+![DevTask Projects](screenshots/projects.png)
+
+### Kanban Task Board
+![DevTask Kanban Board](screenshots/kanban.png)
+
+### Team Management
+![DevTask Team Management](screenshots/team.png)
+
 ## Technology Stack
 
 | Layer | Technologies |
@@ -89,6 +106,13 @@ DevTask/
 │   ├── utils/
 │   ├── server.js
 │   └── package.json
+│
+├── screenshots/
+│   ├── login.png
+│   ├── dashboard.png
+│   ├── projects.png
+│   ├── kanban.png
+│   └── team.png
 │
 ├── .gitignore
 └── README.md
@@ -215,7 +239,7 @@ The current backend test suite has 27 passing tests across authentication, proje
 
 CodeZero VS Code Extension was used as an AI development assistant during the development process.
 
-Development activities will be documented with the actual prompts, AI suggestions, independent verification and outcomes.
+Development activities are documented with the actual tasks performed, AI assistance, independent verification and outcomes.
 
 ### CodeZero Activity 1 – Repository Architecture Analysis
 
