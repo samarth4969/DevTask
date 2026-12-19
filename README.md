@@ -4,7 +4,7 @@ A full-stack MERN application designed to help teams organize projects, assign t
 
 ## Overview
 
-DevTask provides a simple workspace where users can create and manage projects, organize tasks, assign work to team members, and monitor project progress.
+DevTask provides a centralized workspace where users can create and manage projects, organize tasks, assign work to team members, and monitor project progress.
 
 The application uses React for the frontend, Node.js and Express.js for REST APIs, and MongoDB for persistent data storage.
 
@@ -47,18 +47,23 @@ The application uses React for the frontend, Node.js and Express.js for REST API
 ## Screenshots
 
 ### Login Page
+
 ![DevTask Login](screenshots/login.png)
 
 ### Dashboard Overview
+
 ![DevTask Dashboard](screenshots/dashboard.png)
 
 ### Project Management
+
 ![DevTask Projects](screenshots/projects.png)
 
 ### Kanban Task Board
+
 ![DevTask Kanban Board](screenshots/kanban.png)
 
 ### Team Management
+
 ![DevTask Team Management](screenshots/team.png)
 
 ## Technology Stack
@@ -143,7 +148,7 @@ npm install
 
 ### 3. Install backend dependencies
 
-Open another terminal:
+Open another terminal from the project root:
 
 ```bash
 cd server
@@ -226,29 +231,48 @@ Protected endpoints require a JWT Bearer token in the Authorization header.
 
 Backend automated tests use Node.js Test Runner, Supertest and MongoDB Memory Server.
 
-Run tests:
+Run the tests:
 
 ```bash
 cd server
 npm test
 ```
 
-The current backend test suite has 27 passing tests across authentication, projects and tasks.
+### Test Results
+
+The backend test suite contains 27 passing tests.
+
+| Test Category | Tests Passed |
+|---|---:|
+| Authentication | 8 |
+| Project Management | 8 |
+| Task Management | 11 |
+| **Total** | **27** |
+
+All 27 tests passed with zero failures in the latest test run.
 
 ## AI-Assisted Development – CodeZero
 
-CodeZero VS Code Extension was used as an AI development assistant during the development process.
+The CodeZero VS Code extension was used as an AI development assistant during the development process.
 
-Development activities are documented with the actual tasks performed, AI assistance, independent verification and outcomes.
+AI assistance was used for repository analysis and code quality review. The generated suggestions were reviewed against the actual source code.
 
 ### CodeZero Activity 1 – Repository Architecture Analysis
 
 - **Task:** Analyse the complete MERN repository.
 - **Purpose:** Understand frontend and backend architecture, API communication, MongoDB integration and JWT authentication.
+- **AI assistance:** CodeZero analysed the repository structure and explained the responsibilities of important frontend and backend files.
 - **Independent verification:** Compared the generated explanation with the actual source files.
 - **Outcome:** Obtained an architecture overview and identified potential security and maintainability improvements.
 
-Additional activities will be documented after they are performed and verified.
+### CodeZero Activity 2 – Code Quality and Security Review
+
+- **Task:** Review the DevTask application for security vulnerabilities, code quality, validation, error handling and maintainability.
+- **Purpose:** Identify potential weaknesses in the MERN application and understand areas requiring improvement.
+- **AI assistance:** CodeZero analysed the frontend and backend source code and generated a prioritized list of findings.
+- **Independent verification:** Reviewed the reported file locations and compared findings with the actual implementation.
+- **Outcome:** Identified potential security improvements, authentication concerns, duplicated validation logic, inconsistent error handling and opportunities for better code organization.
+- **Implementation status:** Findings were documented for further review. Recommendations were not automatically applied.
 
 ## Known Limitations
 
@@ -256,14 +280,17 @@ Additional activities will be documented after they are performed and verified.
 - No refresh-token mechanism is implemented.
 - The application currently uses a development-oriented API configuration.
 - Pagination and frontend automated tests are not yet implemented.
+- Role-based access control requires further implementation.
 
 ## Future Improvements
 
-- Add role-based access control.
-- Implement pagination.
+- Implement role-based access control.
+- Add pagination for projects and tasks.
 - Add frontend automated testing.
-- Improve centralized authentication error handling.
+- Improve centralized authentication and error handling.
+- Move authentication to secure HttpOnly cookies.
 - Add production deployment configuration.
+- Improve application security with rate limiting and security headers.
 
 ## Author
 
